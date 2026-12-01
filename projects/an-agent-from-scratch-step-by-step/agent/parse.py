@@ -5,3 +5,8 @@ def text_blocks(response):
         if block.get("type") == "text":
             ans.append(block["text"])
     return ans
+
+
+def text_of(response):
+    txt = text_blocks(response)
+    return "\n".join(txt).strip()
