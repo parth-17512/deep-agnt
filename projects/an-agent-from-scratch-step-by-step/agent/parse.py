@@ -19,3 +19,10 @@ def tool_uses(response):
         if block.get("type") == "tool_use":
             matches.append(block)
     return matches
+
+
+def wants_tool(response):
+    if response.get("stop_reason") == "tool_use":
+        return True
+    else:
+        return False
