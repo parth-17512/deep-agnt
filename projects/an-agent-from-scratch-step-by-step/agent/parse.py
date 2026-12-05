@@ -26,3 +26,10 @@ def wants_tool(response):
         return True
     else:
         return False
+
+
+def assistant_message(response):
+    return {
+        "role" : "assistant",
+        "content" : response.get("content") or []
+    }
